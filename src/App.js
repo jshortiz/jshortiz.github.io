@@ -174,22 +174,21 @@ function App() {
     {
       id: 'wp',
       type: 'wordpress',
-      title: 'St. Michael’s College of Iligan — WordPress Website Modernization',
-      badge: 'WordPress & ACF',
+      title: 'St. Michael’s College of Iligan — Website Revamp & Divi 5 Migration',
+      badge: 'WordPress & Divi 5',
       badgeColor: 'brand',
       role: 'WordPress Developer',
       image: `${process.env.PUBLIC_URL}/wp-showcase.jpg`,
-      overview: 'Contributed to modernizing the official St. Michael’s College of Iligan website by improving its design, functionality, and content management capabilities. Enhanced the existing WordPress site using Advanced Custom Fields (ACF) to create dynamic, manageable content sections, allowing administrators to update college departments, leadership information, faculty profiles, and other website content more efficiently without manually editing code.',
+      overview: 'Revamped the official St. Michael’s College of Iligan website from scratch and migrated the legacy site into WordPress using Divi 5. Modernized the institutional design, improved site navigation and mobile responsiveness, and integrated Advanced Custom Fields (ACF) so administrators can easily manage academic programs, campus updates, and department content.',
       features: [
-        'Modernized the existing WordPress website and improved its user interface',
+        'Revamped the institutional website from scratch with a clean, modern layout',
+        'Migrated the old website architecture and content into Divi 5',
+        'Built custom Divi 5 templates, global presets, and reusable page sections',
         'Implemented ACF-powered dynamic content for easier website management',
-        'Developed custom PHP functionality and WordPress theme enhancements',
-        'Built reusable content sections and dynamic college department layouts',
-        'Customized HTML, CSS, and JavaScript for interactive components and responsive layouts',
-        'Improved maintainability by organizing content into manageable, reusable components',
-        'Updated and maintained WordPress plugins to support site functionality'
+        'Customized PHP, HTML, CSS, and JavaScript for interactive components and responsive layouts',
+        'Optimized page load performance, mobile responsiveness, and cross-browser stability'
       ],
-      techStack: ['WordPress', 'PHP', 'Advanced Custom Fields (ACF)', 'HTML5', 'CSS3', 'JavaScript'],
+      techStack: ['WordPress', 'Divi 5', 'PHP', 'Advanced Custom Fields (ACF)', 'HTML5', 'CSS3', 'JavaScript'],
       links: {
         demo: 'https://smciligan.edu.ph/',
         code: 'https://github.com/jshortiz'
