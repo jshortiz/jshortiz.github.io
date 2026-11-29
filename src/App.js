@@ -179,16 +179,16 @@ function App() {
       badgeColor: 'brand',
       role: 'WordPress Developer',
       image: `${process.env.PUBLIC_URL}/wp-showcase.jpg`,
-      overview: 'Revamped the official St. Michael’s College of Iligan website from scratch and migrated the legacy site into WordPress using Divi 5. Modernized the institutional design, improved site navigation and mobile responsiveness, and integrated Advanced Custom Fields (ACF) so administrators can easily manage academic programs, campus updates, and department content.',
+      overview: 'Revamped the official St. Michael’s College of Iligan website from scratch and migrated the legacy site into WordPress using a hybrid Divi 5 Builder setup with custom CSS and JavaScript finishing. Modernized the institutional design, built global Theme Builder headers and footers, and engineered responsive navigation and interactive campus sections across desktop, tablet, and mobile devices.',
       features: [
         'Revamped the institutional website from scratch with a clean, modern layout',
         'Migrated the old website architecture and content into Divi 5',
-        'Built custom Divi 5 templates, global presets, and reusable page sections',
-        'Implemented ACF-powered dynamic content for easier website management',
-        'Customized PHP, HTML, CSS, and JavaScript for interactive components and responsive layouts',
+        'Engineered a hybrid setup combining Divi 5 Builder layouts with custom CSS and JavaScript finishing',
+        'Built custom Divi 5 Theme Builder templates, global presets, and reusable page sections',
+        'Developed modular Child Theme CSS and JavaScript for interactive components, animations, and responsive drawer navigation',
         'Optimized page load performance, mobile responsiveness, and cross-browser stability'
       ],
-      techStack: ['WordPress', 'Divi 5', 'PHP', 'Advanced Custom Fields (ACF)', 'HTML5', 'CSS3', 'JavaScript'],
+      techStack: ['WordPress', 'Divi 5', 'Divi Theme Builder', 'CSS3', 'JavaScript', 'PHP'],
       links: {
         demo: 'https://smciligan.edu.ph/',
         code: 'https://github.com/jshortiz'
