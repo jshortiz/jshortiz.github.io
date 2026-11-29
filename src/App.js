@@ -1172,8 +1172,8 @@ function App() {
                 
                 <div className="mt-4 space-y-2 text-xs text-slate-300">
                   <div className="flex items-center gap-2">
-                    <span className="text-slate-400">Period:</span>
-                    <span className="font-mono text-white">2024 – 2025</span>
+                    <span className="text-slate-400">Batch:</span>
+                    <span className="font-mono text-white">2024-2025</span>
                   </div>
                   <div className="flex items-center gap-2">
                     <span className="text-slate-400">Location:</span>
